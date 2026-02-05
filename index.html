@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أكاديمية التداول - سلسلة الفيديوهات</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <nav class="top-nav">
+          <div class="logo">مـسار التداول</div>
+          <button class="cta">ابدأ الآن</button>
+        </nav>
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="badge">سلسلة مرتبة خطوة بخطوة</span>
+            <h1>واجهة احترافية لدروس التداول</h1>
+            <p>
+              رتّب فيديوهاتك بالترتيب الصحيح، وقدّم تجربة مشاهدة ملهمة تجعل الزائر
+              متحمسًا لإكمال المسار من أول درس حتى آخره.
+            </p>
+            <div class="hero-actions">
+              <button class="cta">مشاهدة الدرس الأول</button>
+              <button class="ghost">استكشاف المنهج</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="stats">
+              <div>
+                <h3 id="totalLessons">12</h3>
+                <span>عدد الدروس</span>
+              </div>
+              <div>
+                <h3 id="totalHours">6.5</h3>
+                <span>ساعات محتوى</span>
+              </div>
+              <div>
+                <h3>+3</h3>
+                <span>محاور رئيسية</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <p>ابدأ من الأساسيات وتدرّج حتى احتراف قراءة الشارتات.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="player-section">
+          <div class="player-header">
+            <h2>مشغل الدروس</h2>
+            <p>اختَر الدرس من القائمة ليظهر هنا مع ملخص سريع.</p>
+          </div>
+          <div class="player">
+            <div class="video-wrapper">
+              <video id="lessonVideo" controls poster="https://images.unsplash.com/photo-1518544889280-64d1f4c6c9b3?auto=format&fit=crop&w=1200&q=80">
+                <source src="" type="video/mp4" />
+                المتصفح لا يدعم تشغيل الفيديو.
+              </video>
+            </div>
+            <div class="lesson-info">
+              <h3 id="lessonTitle">عنوان الدرس يظهر هنا</h3>
+              <p id="lessonDescription">
+                أضف وصفًا موجزًا لكل فيديو حتى يعرف المتابع ماذا سيتعلم في هذا الجزء.
+              </p>
+              <div class="lesson-meta">
+                <span id="lessonDuration">المدة: 00:00</span>
+                <span id="lessonOrder">الدرس 1 من 12</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="playlist-section">
+          <div class="playlist-header">
+            <h2>قائمة الدروس بالترتيب</h2>
+            <p>أنشئ مسارًا واضحًا يساعد المتابع على متابعة كل خطوة.</p>
+          </div>
+          <div id="playlist" class="playlist"></div>
+        </section>
+
+        <section class="cta-section">
+          <div class="cta-card">
+            <div>
+              <h2>أضف فيديوهاتك بسهولة</h2>
+              <p>
+                انسخ ملفات الفيديو إلى مجلد <strong>videos</strong> ثم عدّل قائمة الدروس
+                في ملف <strong>script.js</strong> لتحديث العناوين والترتيب.
+              </p>
+            </div>
+            <button class="cta">اطّلع على طريقة الإضافة</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2024 أكاديمية التداول. جميع الحقوق محفوظة.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
